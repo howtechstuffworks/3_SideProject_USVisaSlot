@@ -8,8 +8,12 @@ are stubs that will be replaced as Modules 2-5 are built.
 import asyncio
 import logging
 import os
+import sys
 
-from modules.listener import TelegramListener
+# Make each module folder importable
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "M1_TelegramListener"))
+
+from listener import TelegramListener
 
 # ── Logging setup ─────────────────────────────────────────────────────────────
 os.makedirs("logs", exist_ok=True)
