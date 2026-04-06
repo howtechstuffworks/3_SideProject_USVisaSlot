@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Telethon session file (contains auth token — never commit)
+*.session
+*.session-journal
+
+# Captured images and logs
+data/captured_images/
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
